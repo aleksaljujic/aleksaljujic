@@ -14,7 +14,7 @@ Machine Learning Engineer @ Synechron · MSc student in Business Intelligence, U
 
 ## 👨‍💻 About Me
 
-Data scientist with an ML engineering background and a research mindset. I design controlled comparisons, evaluate them with proper statistics and implement methods from scratch to understand *why* a result happens, not just what it is.
+Machine learning engineer with a data scientist's mindset and a research streak. I design controlled comparisons, evaluate them with proper statistics and implement methods from scratch to understand *why* a result happens, not just what it is.
 
 - Most at home in the data: cleaning it, validating without leakage, comparing models fairly and explaining the result
 - A bridge between technical and business work: MSc in Business Intelligence, with experience in enterprise processes and BI reporting
