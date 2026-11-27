@@ -1,6 +1,6 @@
 # Aleksa Ljujić
 
-Data Scientist & Machine Learning Engineer @ Synechron · MSc student in Business Intelligence, University of Belgrade
+Machine Learning Engineer @ Synechron · MSc student in Business Intelligence, University of Belgrade
 📍 Belgrade, Serbia
 
 <div align="center">
